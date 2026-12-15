@@ -1,0 +1,2 @@
+# No external Python dependencies required.
+# Uses only the Python 3.10+ standard library and a local Ollama instance.
